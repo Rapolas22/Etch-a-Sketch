@@ -11,19 +11,15 @@ function buildTheGrid(size, gridElement){
         square.style.height = `${squareSize}`;
         squares.appendChild(square);
 
+        square.addEventListener('mouseover', () => {
+            square.style.backgroundColor = 'red';
+        });
     }
     gridElement.appendChild(squares);
 }
 
 buildTheGrid(16, document.querySelector('.grid'));
 
-const squares = document.querySelectorAll('.square');
-
-squares.forEach(square => {
-    square.addEventListener('mouseover', () => {
-        square.style.backgroundColor = 'red';
-    });
-});
 
 const resetBtn = document.getElementById("reset");
 const newGridBtn = document.getElementById("newGrid");
@@ -40,8 +36,14 @@ newGridBtn.addEventListener('click', () => {
 
     if(value > 0 && value <= 100)
     {
-        document.querySelector('.grid').innerHTML = '';
+        document.querySelector('.grid').textContent = '';
         buildTheGrid(value, document.querySelector('.grid'));
+        const squares = document.querySelectorAll('.square');
+        squares.forEach(square => {
+            square.addEventListener('mouseover', () => {
+                square.style.backgroundColor = 'red';
+            });
+        });
     }
     else{
         alert("Please enter a valid number between 1 and 100.");
