@@ -8,20 +8,37 @@ body{
     background-color: rgb(61, 61, 61);
     display: flex;
     justify-content: center;
-    align-items: center;
     min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+   
 }
 
-/* .wrapper{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-} */
+h1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.wrapper{
+    overflow: hidden;
+}
 
-.square{
-    background-color: aqua;
-    border: 1px solid black;
+.grid{
+    border: 10px solid black;
+    width: 900px;
+    height: 1000px;
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+.square {
+    background-color: white;
+    border: 2px solid black;
+    width: 6.25%;
+    height: 6.25%;
+    box-sizing: border-box;
 }
 
 .square:hover{
