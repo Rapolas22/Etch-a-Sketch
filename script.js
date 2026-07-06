@@ -1,4 +1,7 @@
 
+const resetBtn = document.getElementById("reset");
+const newGridBtn = document.getElementById("newGrid");
+
 function buildTheGrid(size, gridElement){
 
     let squares = new DocumentFragment();
@@ -16,15 +19,14 @@ function buildTheGrid(size, gridElement){
         });
     }
     gridElement.appendChild(squares);
+    
 }
 
 buildTheGrid(16, document.querySelector('.grid'));
 
 
-const resetBtn = document.getElementById("reset");
-const newGridBtn = document.getElementById("newGrid");
-
 resetBtn.addEventListener('click', () => {
+    const squares = document.querySelectorAll('.square');
     squares.forEach(square => {
         square.style.backgroundColor = 'white';
     });
@@ -38,12 +40,12 @@ newGridBtn.addEventListener('click', () => {
     {
         document.querySelector('.grid').textContent = '';
         buildTheGrid(value, document.querySelector('.grid'));
-        const squares = document.querySelectorAll('.square');
-        squares.forEach(square => {
-            square.addEventListener('mouseover', () => {
-                square.style.backgroundColor = 'red';
-            });
-        });
+        // const squares = document.querySelectorAll('.square');
+        // squares.forEach(square => {
+        //     square.addEventListener('mouseover', () => {
+        //         square.style.backgroundColor = 'red';
+        //     });
+        // });
     }
     else{
         alert("Please enter a valid number between 1 and 100.");
