@@ -41,6 +41,17 @@ h1{
     box-sizing: border-box;
 }
 
-.square:hover{
-    background-color: rgb(0, 151, 151);
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 50px;
+}
+
+button{
+    padding: 20px 50px;
+    text-align: center;
+    font-size: 30px;
+
 }
