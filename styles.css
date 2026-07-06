@@ -20,9 +20,6 @@ h1{
     font-size: 3rem;
     margin-bottom: 20px;
 }
-.wrapper{
-    overflow: hidden;
-}
 
 .grid{
     border: 10px solid black;
@@ -53,5 +50,4 @@ button{
     padding: 20px 50px;
     text-align: center;
     font-size: 30px;
-
 }
